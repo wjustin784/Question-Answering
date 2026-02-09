@@ -8,6 +8,12 @@
 
 ## 1. Project Overview
 
+### Task goal:
+<img src="img/task.png" width="400">
+
+### Pipeline:
+<img src="img/pipeline.png" width="600">
+
 The pipeline consists of **Selector (paragraph selection, multiple choice) → QA (extractive QA)**：
 - Selector: Each question’s 4 candidate paragraphs are converted into a SWAG-style multiple-choice format.
 We fine-tune `AutoModelForMultipleChoice` and output the `top-k` paragraphs to `selector_out.json`.
